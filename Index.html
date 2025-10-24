@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campanha: Por que Amamentar?</title>
+    <!-- Importação do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Importação da fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Aplicando a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <!-- 1. Cabeçalho -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+            <div class="mb-2 sm:mb-0">
+                <h1 class="text-2xl font-bold text-pink-600">Por que Amamentar?</h1>
+                <p class="text-sm text-gray-500">Trabalho V1 - Entrega: 30/10/25</p>
+                
+                <!-- Informações Adicionadas -->
+                <div class="text-sm text-gray-600 mt-2">
+                    <p><strong>Aluno:</strong> Daniel Vieira Pereira</p>
+                    <p><strong>Professora:</strong> Beth</p>
+                    <p><strong>Colégio:</strong> Colégio Potencial</p>
+                </div>
+                
+            </div>
+            <div class="flex space-x-4">
+                <a href="#inicio" class="text-gray-600 hover:text-pink-600">Início</a>
+                <a href="#beneficios" class="text-gray-600 hover:text-pink-600">Benefícios</a>
+                <a href="#figuras" class="text-gray-600 hover:text-pink-600">Figuras</a>
+                <a href="#bibliografia" class="text-gray-600 hover:text-pink-600">Bibliografia</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Seção Inicial (Frase Motivacional) -->
+        <section id="inicio" class="text-center my-12 p-8 bg-white rounded-lg shadow-lg">
+            <h2 class="text-2xl md:text-3xl font-bold text-pink-700 mb-4">"Amamentação é quando o amor transborda em forma de alimento."</h2>
+            <p class="text-lg text-gray-600">Descubra a importância desse ato de amor e nutrição.</p>
+            <div class="mt-8 w-full h-64 md:h-80 lg:h-96 bg-pink-100 rounded-lg flex items-center justify-center">
+                <!-- IMAGEM PRINCIPAL (ATUALIZADA) -->
+                <img src="https://i.postimg.cc/Hng83rh3/Posts-Site-3.png" 
+                     alt="Mãe amamentando seu bebê com carinho" 
+                     class="w-full h-full object-cover rounded-lg"
+                     onerror="this.src='https://placehold.co/800x300/FFE4E6/DC2626?text=IMAGEM+PRINCIPAL'; this.onerror=null;">
+            </div>
+        </section>
+
+        <!-- 2. O Texto -->
+        <section id="beneficios" class="my-16">
+            <h2 class="text-3xl font-bold text-center text-pink-700 mb-8">Benefícios da Amamentação</h2>
+            
+            <div class="bg-white p-8 md:p-12 rounded-lg shadow-lg">
+                <div class="text-lg text-gray-700 leading-relaxed space-y-6">
+                    <p>Amamentar é um dos maiores presentes que uma mãe pode dar ao seu bebê, e a si mesma. É um gesto que nutre o corpo e fortalece a alma, criando um vínculo incomparável.</p>
+
+                    <h3 class="text-2xl font-bold text-pink-600 pt-4">Para o Bebê:</h3>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>É a nutrição completa: protege contra diarreias, infecções e alergias.</li>
+                        <li>Reduz o risco de doenças futuras como hipertensão, diabetes e obesidade.</li>
+                        <li>Ajuda no desenvolvimento cognitivo e emocional da criança.</li>
+                        <li>É de fácil digestão, prevenindo cólicas e desconfortos.</li>
+                    </ul>
+
+                    <h3 class="text-2xl font-bold text-pink-600 pt-4">Para a Mãe:</h3>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Reduz o risco de câncer de mama, ovário e endométrio.</li>
+                        <li>Ajuda o útero a voltar ao tamanho normal e diminui o sangramento pós-parto.</li>
+                        <li>Protege contra diabetes tipo 2 e doenças cardiovasculares.</li>
+                        <li>E, claro, fortalece o laço afetivo com o bebê a cada mamada.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Frases Motivacionais Adicionais -->
+        <section class="my-16 text-center">
+            <div class="bg-pink-600 text-white p-10 rounded-lg shadow-xl">
+                <blockquote class="text-2xl md:text-3xl font-semibold italic">
+                    "Amamentar vai muito além de nutrir, é um ato de amor, carinho e profunda conexão com o bebê."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- 4. Figuras -->
+        <section id="figuras" class="my-16">
+            <h2 class="text-3xl font-bold text-center text-pink-700 mb-8">Figuras</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Figura 1 (ATUALIZADA) -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://i.postimg.cc/QdTsNft9/7cc9e039fa75e7f3a1439a21dc33f59d.jpg" 
+                         alt="Bebê segurando o dedo da mãe" 
+                         class="w-full h-48 object-cover"
+                         onerror="this.src='https://placehold.co/600x400/FFF0F5/E11D48?text=FIGURA+1'; this.onerror=null;">
+                    <p class="p-4 text-center text-gray-600">Vínculo materno</p>
+                </div>
+                <!-- Figura 2 (ATUALIZADA) -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://i.postimg.cc/QxgwfvHV/download.jpg" 
+                         alt="Bebê saudável e feliz" 
+                         class="w-full h-48 object-cover"
+                         onerror="this.src='https://placehold.co/600x400/FFF0F5/E11D48?text=FIGURA+2'; this.onerror=null;">
+                    <p class="p-4 text-center text-gray-600">Nutrição e proteção</p>
+                </div>
+                <!-- Figura 3 (ATUALIZADA) -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://i.postimg.cc/DyQHxR8G/download-1.jpg" 
+                         alt="Mãe saudável e feliz abraçando seu bebê" 
+                         class="w-full h-48 object-cover"
+                         onerror="this.src='https://placehold.co/600x400/FFF0F5/E11D48?text=FIGURA+3'; this.onerror=null;">
+                    <p class="p-4 text-center text-gray-600">Saúde da mãe</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. Bibliografia -->
+    <footer id="bibliografia" class="bg-gray-800 text-white mt-16 p-10">
+        <div class="container mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-4">Bibliografia</h3>
+            <p class="text-gray-400 mb-6">Fontes de informação utilizadas neste trabalho:</p>
+            <ul class="space-y-2 text-gray-300">
+                <li>Ministério da Saúde do Brasil (gov.br/saude)</li>
+                <li>UNICEF (unicef.org/brazil)</li>
+                <li>Organização Pan-Americana da Saúde (OPAS/OMS)</li>
+                <li>Tua Saúde & Brasil Escola</li>
+            </ul>
+            <div class="mt-8 border-t border-gray-700 pt-6">
+                <p class="text-sm text-gray-500">Projeto de Campanha - 2025</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
